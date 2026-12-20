@@ -1,3 +1,4 @@
+flask
 requests
 urllib3
 pycryptodome
@@ -8,4 +9,4 @@ protobuf-decoder
 aiohttp
 cfonts
 psutil
-python-telegram-bot[job-queue]>=21.7
+python-telegram-bot>=21.7
