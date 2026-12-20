@@ -2,6 +2,7 @@ requests
 urllib3
 pycryptodome
 protobuf
+psutil
 httpx
 google-play-scraper
 protobuf-decoder
