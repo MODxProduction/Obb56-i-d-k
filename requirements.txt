@@ -2,10 +2,10 @@ requests
 urllib3
 pycryptodome
 protobuf
-psutil
 httpx
 google-play-scraper
 protobuf-decoder
 aiohttp
 cfonts
-python-telegram-bot==20.7
+psutil
+python-telegram-bot[job-queue]>=21.7
